@@ -1,0 +1,6 @@
+{
+  "name": "ApexData AI",
+  "description": "Executive data intelligence, automated dataset profiling, data quality diagnostics, statistical analytics, and predictive modeling workspace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
